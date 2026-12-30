@@ -1,16 +1,17 @@
 {
     "devDependencies": {
-        "@babel/core": "^7.17.0",
-        "@babel/preset-env": "^7.16.0",
+        "@babel/core": "^8.0.0",
+        "@babel/preset-env": "^8.0.0",
         "@hotwired/stimulus": "^3.0.0",
-        "@symfony/stimulus-bridge": "^3.2.0",
-        "@symfony/webpack-encore": "^4.0.0",
+        "@symfony/stimulus-bridge": "^4.0.3",
+        "@symfony/webpack-encore": "^7.2.1",
+        "babel-plugin-polyfill-corejs3": "^1.0.0",
         "core-js": "^3.23.0",
-        "regenerator-runtime": "^0.13.9",
         "sass": "^1.58.3",
-        "sass-loader": "^13.0.0",
-        "webpack": "^5.74.0",
-        "webpack-cli": "^4.10.0",
+        "sass-loader": "^17.2.0",
+        "webpack": "^5.114.5",
+        "webpack-cli": "^7.3.4",
+        "webpack-dev-server": "^6.4.1",
         "webpack-notifier": "^1.15.0"
     },
     "license": "UNLICENSED",
@@ -25,5 +26,12 @@
         "@fortawesome/fontawesome-free": "^6.3.0",
         "bootstrap": "^5.2.3",
         "font-awesome": "^4.7.0"
+    },
+    "overrides": {
+        "css-select": "^7.0.0",
+        "htmlparser2": "^12.0.0",
+        "node-notifier": {
+            "uuid": "^11.1.1"
+        }
     }
 }

@@ -6,7 +6,6 @@ use App\Entity\Contract;
 use App\Form\ContractType;
 use App\Service\PdfService;
 use Dompdf\Dompdf;
-use Knp\Bundle\SnappyBundle\Snappy\Response\PdfResponse;
 use Doctrine\Persistence\ManagerRegistry;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
